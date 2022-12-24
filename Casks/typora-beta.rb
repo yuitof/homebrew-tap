@@ -3,9 +3,9 @@ cask "typora-beta" do
   sha256 "cc8c9b07f4584f81b214d4a2cbc270cb1171d7262f0f7ffdd466f8b74b2da38e"
 
   url "https://download.typora.io/mac/Typora-#{version}.dmg"
-  name "typora-beta"
-  desc ""
+  name "Typora beta"
+  desc "A truly minimal markdown editor."
   homepage "https://typora.io/"
 
-  app ""
+  app "Typora.app"
 end
