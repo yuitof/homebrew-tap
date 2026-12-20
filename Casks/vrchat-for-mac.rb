@@ -1,7 +1,7 @@
 # Written by scripts/release-cask.sh in https://github.com/yuitof/vrchat-for-mac for each release.
 cask "vrchat-for-mac" do
-  version "0.1.1"
-  sha256 "891742c7c09b5129acff773f8b9f2f77e7c89e22026d22abbc20a5bed0fda2a9"
+  version "0.1.2"
+  sha256 "59e873ac61364d2e43f9d1c51cf3027848cb1a90ba96d3fb5a039efafcf6afed"
 
   url "https://github.com/yuitof/vrchat-for-mac/releases/download/v#{version}/VRChat.app.zip"
   name "VRChat for Mac"
@@ -13,6 +13,8 @@ cask "vrchat-for-mac" do
     strategy :github_latest
   end
 
+  # The app installs newer releases itself at launch (ADR-0033); brew upgrade --greedy still can.
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
