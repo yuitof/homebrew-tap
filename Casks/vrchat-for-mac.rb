@@ -1,7 +1,7 @@
 # Written by scripts/release-cask.sh in https://github.com/yuitof/vrchat-for-mac for each release.
 cask "vrchat-for-mac" do
-  version "0.1.2"
-  sha256 "59e873ac61364d2e43f9d1c51cf3027848cb1a90ba96d3fb5a039efafcf6afed"
+  version "0.1.3"
+  sha256 "89cccb44ee0f87ea6a7bdb1a5cdc93ccc6eaea0e42da31309b031b214040d3df"
 
   url "https://github.com/yuitof/vrchat-for-mac/releases/download/v#{version}/VRChat.app.zip"
   name "VRChat for Mac"
